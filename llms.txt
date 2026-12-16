@@ -20,6 +20,9 @@
 
 ## 안내 페이지
 - [가격](https://vivre-training.com/price/): 1:1·2:1 PT, 헬스 회원권, 30분 PT 가격표
+- [다이어트 PT](https://vivre-training.com/diet/): 첫날 인바디·식단·4주 차 다시 측정, 가격
+- [낮 시간 PT](https://vivre-training.com/daytime/): 오전 6시~오후 4시 30분 PT와 1:1 PT
+- [헬스장 · 회원권](https://vivre-training.com/gym/): 회원권만 등록하고 혼자 운동, 가격·시간·시설
 - [트레이너](https://vivre-training.com/trainers/): 선생님 6명과 자격
 - [처음 오시는 분](https://vivre-training.com/first/): 첫날 50분 무료 체험수업 흐름
 - [자주 묻는 질문](https://vivre-training.com/faq/): 질문 10가지와 답
