@@ -18,6 +18,7 @@
 - 네이버 플레이스: https://map.naver.com/p/entry/place/1193233179
 - 유튜브: https://www.youtube.com/@vivre_training
 - 구글 지도: https://maps.google.com/?cid=12792299189369787080
+- 다짐: https://www.da-gym.co.kr/detail/6b23632264e3433f46d3bbd7
 
 ## 안내 페이지
 - [가격](https://vivre-training.com/price/): 1:1·2:1 PT, 헬스 회원권, 30분 PT 가격표
