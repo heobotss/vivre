@@ -198,6 +198,14 @@ section{position:relative}
 .voice-cell .k{font-size:15px;color:var(--ink-2);line-height:1.5;margin-top:14px}
 .voice-cell:first-child .v{color:#fff}
 .voice-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:36px}
+.voice-cases-h{margin-top:clamp(56px,6vw,88px)}
+.voice-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px);margin-top:20px;border-bottom:1px solid var(--line)}
+.voice-cases li{padding:28px 0;border-top:1px solid var(--line)}
+.voice-cases .tag{font-size:14px;color:var(--ink-3);letter-spacing:.04em}
+.voice-cases h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.02em;line-height:1.4;margin:6px 0 8px}
+.voice-cases li p:last-child{color:var(--ink-2);font-size:17px}
+.voice-note{margin-top:16px;font-size:14px;color:var(--ink-3)}
+@media (max-width:767px){.voice-cases{grid-template-columns:minmax(0,1fr)}}
 .voice-foot p{font-size:clamp(17px,1.5vw,20px);color:var(--ink);max-width:34em}
 
 /* ───────── 3. 이런 분들 ───────── */
@@ -531,10 +539,12 @@ section{position:relative}
       <h2 class="display rv rv-d1">운동이 처음이거나,<br>몸이 예전 같지 않거나.</h2>
     </div>
     <ol class="who-list">
-      <li class="rv"><span class="n">01</span><div><h3>목·허리·무릎이 아파 운동이 겁나는 분</h3><p>아프지 않은 동작부터. 무리 없이 다시 움직이게 합니다.</p></div></li>
-      <li class="rv"><span class="n">02</span><div><h3>거북목·말린 어깨, 종일 앉아 있는 분</h3><p>굳은 곳부터 찾아 풀고, 바른 자세를 몸에 익힙니다.</p></div></li>
-      <li class="rv"><span class="n">03</span><div><h3>출산 뒤, 나이 들며 달라진 몸</h3><p>굶지 않습니다. 식단과 근력으로 다시 만듭니다.</p></div></li>
-      <li class="rv"><span class="n">04</span><div><h3>혼자 하다 번번이 멈춘 분</h3><p>이번엔 혼자가 아닙니다. 끝까지 옆에서 봅니다.</p></div></li>
+      <li class="rv"><span class="n">01</span><div><h3>다이어트 PT — 굶지 않고 빼고 싶은 분</h3><p>굶지 않습니다. 식단과 근력으로 다시 만듭니다. 출산 뒤, 나이 들며 달라진 몸도 같습니다.</p></div></li>
+      <li class="rv"><span class="n">02</span><div><h3>PT가 처음인 분, 운동 초보</h3><p>기구 이름과 자세부터 알려 드립니다. 혼자서도 운동할 수 있게 가르칩니다.</p></div></li>
+      <li class="rv"><span class="n">03</span><div><h3>체형교정 — 거북목·말린 어깨, 종일 앉아 있는 분</h3><p>굳은 곳부터 찾아 풀고, 바른 자세를 몸에 익힙니다.</p></div></li>
+      <li class="rv"><span class="n">04</span><div><h3>통증이 있어 운동이 겁나는 분 — 목·허리·무릎</h3><p>아프지 않은 동작부터. 무리 없이 다시 움직이게 합니다.</p></div></li>
+      <li class="rv"><span class="n">05</span><div><h3>직장인 저녁 PT — 퇴근 뒤에 오시는 분</h3><p>평일 밤 11시까지 엽니다. 출근 전과 점심에는 30분 PT도 있습니다.</p></div></li>
+      <li class="rv"><span class="n">06</span><div><h3>혼자 하다 번번이 멈춘 분</h3><p>이번엔 혼자가 아닙니다. 끝까지 옆에서 봅니다.</p></div></li>
     </ol>
   </div>
 </section>

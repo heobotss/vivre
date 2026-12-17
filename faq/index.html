@@ -215,6 +215,14 @@ section{position:relative}
 .voice-cell .k{font-size:15px;color:var(--ink-2);line-height:1.5;margin-top:14px}
 .voice-cell:first-child .v{color:#fff}
 .voice-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:36px}
+.voice-cases-h{margin-top:clamp(56px,6vw,88px)}
+.voice-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px);margin-top:20px;border-bottom:1px solid var(--line)}
+.voice-cases li{padding:28px 0;border-top:1px solid var(--line)}
+.voice-cases .tag{font-size:14px;color:var(--ink-3);letter-spacing:.04em}
+.voice-cases h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.02em;line-height:1.4;margin:6px 0 8px}
+.voice-cases li p:last-child{color:var(--ink-2);font-size:17px}
+.voice-note{margin-top:16px;font-size:14px;color:var(--ink-3)}
+@media (max-width:767px){.voice-cases{grid-template-columns:minmax(0,1fr)}}
 .voice-foot p{font-size:clamp(17px,1.5vw,20px);color:var(--ink);max-width:34em}
 
 /* ───────── 3. 이런 분들 ───────── */

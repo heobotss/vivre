@@ -198,6 +198,14 @@ section{position:relative}
 .voice-cell .k{font-size:15px;color:var(--ink-2);line-height:1.5;margin-top:14px}
 .voice-cell:first-child .v{color:#fff}
 .voice-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:36px}
+.voice-cases-h{margin-top:clamp(56px,6vw,88px)}
+.voice-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px);margin-top:20px;border-bottom:1px solid var(--line)}
+.voice-cases li{padding:28px 0;border-top:1px solid var(--line)}
+.voice-cases .tag{font-size:14px;color:var(--ink-3);letter-spacing:.04em}
+.voice-cases h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.02em;line-height:1.4;margin:6px 0 8px}
+.voice-cases li p:last-child{color:var(--ink-2);font-size:17px}
+.voice-note{margin-top:16px;font-size:14px;color:var(--ink-3)}
+@media (max-width:767px){.voice-cases{grid-template-columns:minmax(0,1fr)}}
 .voice-foot p{font-size:clamp(17px,1.5vw,20px);color:var(--ink);max-width:34em}
 
 /* ───────── 3. 이런 분들 ───────── */
@@ -536,7 +544,7 @@ section{position:relative}
         <p class="eyebrow rv">시설</p>
         <h2 class="display rv rv-d1">몸만 오시면 됩니다.</h2>
       </div>
-      <p class="lead rv rv-d2">구역마다 나눈 운동 공간, 개별 샤워 부스.<br>회원권으로 혼자 운동하셔도 됩니다.</p>
+      <p class="lead rv rv-d2">PT 없이 헬스장만 이용하셔도 됩니다. 유산소 존, 웨이트 머신 존, 프리웨이트 존, 스트레칭·기능성 존으로 나뉘어 있습니다. 수건은 센터에서 드리고, 샤워는 개별 부스에서 합니다. 평일 오전 6시부터 밤 11시까지, 토요일은 오전 9시부터 오후 6시까지 엽니다.</p>
     </div>
     <div class="space-grid">
       <figure class="ph px a rv"><img src="/photos/03-cardio.jpg" srcset="/photos/03-cardio-800.jpg 800w, /photos/03-cardio.jpg 1600w" sizes="(max-width:1023px) 100vw, 66vw" alt="6층 통창 너머로 산이 보이는 유산소 존" width="1600" height="1600" loading="lazy"><figcaption>유산소 존 — 6층, 산을 보며</figcaption></figure>
@@ -544,7 +552,7 @@ section{position:relative}
       <figure class="ph c rv"><img src="/photos/04-machine.jpg" srcset="/photos/04-machine-800.jpg 800w, /photos/04-machine.jpg 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="웨이트 머신 존" width="1600" height="1600" loading="lazy"><figcaption>웨이트 머신 존</figcaption></figure>
       <figure class="ph c rv rv-d1"><img src="/photos/05-free.jpg?v=1022" srcset="/photos/05-free-800.jpg?v=1022 800w, /photos/05-free.jpg?v=1022 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="프리웨이트 존" width="1600" height="1600" loading="lazy"><figcaption>프리웨이트 존</figcaption></figure>
       <figure class="ph c rv rv-d2"><img src="/photos/06-stretch.jpg?v=1022" srcset="/photos/06-stretch-800.jpg?v=1022 800w, /photos/06-stretch.jpg?v=1022 1496w" sizes="(max-width:1023px) 50vw, 33vw" alt="스트레칭·기능성 존" width="1496" height="1122" loading="lazy"><figcaption>스트레칭·기능성 존</figcaption></figure>
-      <figure class="ph c rv rv-d3"><img src="/photos/07-locker.jpg" srcset="/photos/07-locker-800.jpg 800w, /photos/07-locker.jpg 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="개인 락커와 개별 샤워 부스" width="1600" height="1600" loading="lazy"><figcaption>개인 락커 · 개별 샤워 부스</figcaption></figure>
+      <figure class="ph c rv rv-d3"><img src="/photos/07-locker.jpg" srcset="/photos/07-locker-800.jpg 800w, /photos/07-locker.jpg 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="락커와 개별 샤워 부스" width="1600" height="1600" loading="lazy"><figcaption>락커 · 개별 샤워 부스</figcaption></figure>
     </div>
   </div>
 </section>

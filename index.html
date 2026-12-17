@@ -218,6 +218,14 @@ section{position:relative}
 .voice-cell .k{font-size:15px;color:var(--ink-2);line-height:1.5;margin-top:14px}
 .voice-cell:first-child .v{color:#fff}
 .voice-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:36px}
+.voice-cases-h{margin-top:clamp(56px,6vw,88px)}
+.voice-cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(32px,5vw,72px);margin-top:20px;border-bottom:1px solid var(--line)}
+.voice-cases li{padding:28px 0;border-top:1px solid var(--line)}
+.voice-cases .tag{font-size:14px;color:var(--ink-3);letter-spacing:.04em}
+.voice-cases h3{font-size:clamp(20px,1.7vw,24px);font-weight:500;letter-spacing:-.02em;line-height:1.4;margin:6px 0 8px}
+.voice-cases li p:last-child{color:var(--ink-2);font-size:17px}
+.voice-note{margin-top:16px;font-size:14px;color:var(--ink-3)}
+@media (max-width:767px){.voice-cases{grid-template-columns:minmax(0,1fr)}}
 .voice-foot p{font-size:clamp(17px,1.5vw,20px);color:var(--ink);max-width:34em}
 
 /* ───────── 3. 이런 분들 ───────── */
@@ -555,6 +563,14 @@ section{position:relative}
       <li class="voice-cell rv rv-d3"><p class="v num" data-count="292">292</p><p class="k">시설이 깔끔해요</p></li>
       <li class="voice-cell rv rv-d4"><p class="v num" data-count="271">271</p><p class="k">맞춤 케어를 잘해줘요</p></li>
     </ul>
+    <p class="eyebrow voice-cases-h rv">회원 후기에서 옮긴 이야기</p>
+    <ul class="voice-cases">
+      <li class="rv"><p class="tag">다이어트 PT · 1년</p><h3>62kg에서 53kg으로, 그리고 유지</h3><p>식단을 한꺼번에 조이지 않고 하나씩 바꿨습니다. 지금은 선생님이 확인하지 않아도 스스로 챙겨 드신다고 합니다.</p></li>
+      <li class="rv"><p class="tag">직장인 · 6개월</p><h3>회사 다니며 천천히 10kg</h3><p>체력이 떨어져 힘든 때마다 그날 컨디션에 맞춰 수업을 바꿨습니다. 혼자였다면 진작 그만뒀을 거라고 하셨습니다.</p></li>
+      <li class="rv"><p class="tag">체형 · 통증 · PT 20회</p><h3>2~4주마다 붙이던 파스를 끊었습니다</h3><p>말린 어깨와 걸음걸이 때문에 어깨와 무릎이 아프던 분입니다. 왜 이 운동을 하는지 설명을 들으며 배웠고, 운동을 시작한 뒤로는 파스를 붙인 적이 없다고 합니다.</p></li>
+      <li class="rv"><p class="tag">운동 초보</p><h3>서는 법, 걷는 법, 숨 쉬는 법부터</h3><p>기구 쓰는 법과 함께 몸을 바르게 쓰는 법을 배웠습니다. 혼자 운동할 기초가 잡혔고, 운동이 좋아졌다고 합니다.</p></li>
+    </ul>
+    <p class="voice-note rv">네이버 방문자 리뷰를 줄여 옮겼습니다. 변화는 사람마다 다릅니다.</p>
     <div class="voice-foot rv">
       <p>2년째 다니고, 버스로 30분 걸려 오고, 가족까지 데려옵니다.</p>
       <a class="link" href="https://m.place.naver.com/place/1193233179/review/visitor">네이버 리뷰 전체 보기 →</a>
@@ -570,10 +586,12 @@ section{position:relative}
       <h2 class="display rv rv-d1">운동이 처음이거나,<br>몸이 예전 같지 않거나.</h2>
     </div>
     <ol class="who-list">
-      <li class="rv"><span class="n">01</span><div><h3>목·허리·무릎이 아파 운동이 겁나는 분</h3><p>아프지 않은 동작부터. 무리 없이 다시 움직이게 합니다.</p></div></li>
-      <li class="rv"><span class="n">02</span><div><h3>거북목·말린 어깨, 종일 앉아 있는 분</h3><p>굳은 곳부터 찾아 풀고, 바른 자세를 몸에 익힙니다.</p></div></li>
-      <li class="rv"><span class="n">03</span><div><h3>출산 뒤, 나이 들며 달라진 몸</h3><p>굶지 않습니다. 식단과 근력으로 다시 만듭니다.</p></div></li>
-      <li class="rv"><span class="n">04</span><div><h3>혼자 하다 번번이 멈춘 분</h3><p>이번엔 혼자가 아닙니다. 끝까지 옆에서 봅니다.</p></div></li>
+      <li class="rv"><span class="n">01</span><div><h3>다이어트 PT — 굶지 않고 빼고 싶은 분</h3><p>굶지 않습니다. 식단과 근력으로 다시 만듭니다. 출산 뒤, 나이 들며 달라진 몸도 같습니다.</p></div></li>
+      <li class="rv"><span class="n">02</span><div><h3>PT가 처음인 분, 운동 초보</h3><p>기구 이름과 자세부터 알려 드립니다. 혼자서도 운동할 수 있게 가르칩니다.</p></div></li>
+      <li class="rv"><span class="n">03</span><div><h3>체형교정 — 거북목·말린 어깨, 종일 앉아 있는 분</h3><p>굳은 곳부터 찾아 풀고, 바른 자세를 몸에 익힙니다.</p></div></li>
+      <li class="rv"><span class="n">04</span><div><h3>통증이 있어 운동이 겁나는 분 — 목·허리·무릎</h3><p>아프지 않은 동작부터. 무리 없이 다시 움직이게 합니다.</p></div></li>
+      <li class="rv"><span class="n">05</span><div><h3>직장인 저녁 PT — 퇴근 뒤에 오시는 분</h3><p>평일 밤 11시까지 엽니다. 출근 전과 점심에는 30분 PT도 있습니다.</p></div></li>
+      <li class="rv"><span class="n">06</span><div><h3>혼자 하다 번번이 멈춘 분</h3><p>이번엔 혼자가 아닙니다. 끝까지 옆에서 봅니다.</p></div></li>
     </ol>
   </div>
 </section>
@@ -657,7 +675,7 @@ section{position:relative}
         <p class="eyebrow rv">시설</p>
         <h2 class="display rv rv-d1">몸만 오시면 됩니다.</h2>
       </div>
-      <p class="lead rv rv-d2">구역마다 나눈 운동 공간, 개별 샤워 부스.<br>회원권으로 혼자 운동하셔도 됩니다.</p>
+      <p class="lead rv rv-d2">PT 없이 헬스장만 이용하셔도 됩니다. 유산소 존, 웨이트 머신 존, 프리웨이트 존, 스트레칭·기능성 존으로 나뉘어 있습니다. 수건은 센터에서 드리고, 샤워는 개별 부스에서 합니다. 평일 오전 6시부터 밤 11시까지, 토요일은 오전 9시부터 오후 6시까지 엽니다.</p>
     </div>
     <div class="space-grid">
       <figure class="ph px a rv"><img src="photos/03-cardio.jpg" srcset="photos/03-cardio-800.jpg 800w, photos/03-cardio.jpg 1600w" sizes="(max-width:1023px) 100vw, 66vw" alt="6층 통창 너머로 산이 보이는 유산소 존" width="1600" height="1600" loading="lazy"><figcaption>유산소 존 — 6층, 산을 보며</figcaption></figure>
@@ -665,7 +683,7 @@ section{position:relative}
       <figure class="ph c rv"><img src="photos/04-machine.jpg" srcset="photos/04-machine-800.jpg 800w, photos/04-machine.jpg 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="웨이트 머신 존" width="1600" height="1600" loading="lazy"><figcaption>웨이트 머신 존</figcaption></figure>
       <figure class="ph c rv rv-d1"><img src="photos/05-free.jpg?v=1022" srcset="photos/05-free-800.jpg?v=1022 800w, photos/05-free.jpg?v=1022 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="프리웨이트 존" width="1600" height="1600" loading="lazy"><figcaption>프리웨이트 존</figcaption></figure>
       <figure class="ph c rv rv-d2"><img src="photos/06-stretch.jpg?v=1022" srcset="photos/06-stretch-800.jpg?v=1022 800w, photos/06-stretch.jpg?v=1022 1496w" sizes="(max-width:1023px) 50vw, 33vw" alt="스트레칭·기능성 존" width="1496" height="1122" loading="lazy"><figcaption>스트레칭·기능성 존</figcaption></figure>
-      <figure class="ph c rv rv-d3"><img src="photos/07-locker.jpg" srcset="photos/07-locker-800.jpg 800w, photos/07-locker.jpg 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="개인 락커와 개별 샤워 부스" width="1600" height="1600" loading="lazy"><figcaption>개인 락커 · 개별 샤워 부스</figcaption></figure>
+      <figure class="ph c rv rv-d3"><img src="photos/07-locker.jpg" srcset="photos/07-locker-800.jpg 800w, photos/07-locker.jpg 1600w" sizes="(max-width:1023px) 50vw, 33vw" alt="락커와 개별 샤워 부스" width="1600" height="1600" loading="lazy"><figcaption>락커 · 개별 샤워 부스</figcaption></figure>
     </div>
     <p class="more-link rv"><a class="link" href="/visit/">시설·오시는 길 자세히 보기 →</a></p>
   </div>
